@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Robótica</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Sistemas Fotovoltaicos</a>
+            <a href="On_grid.html">On-Grid</a>
+            <a href="Off_grid.html">Off-Grid</a>
+            <a href="hibrid.html">Sistema Hibrido</a>
+            <a href="./img.html">Imagens e videos</a> 
+            <a href="arduino.html">Arduino</a>
+         </nav>
+
+    </header><br><br>
+    <h1 class="titulo">Conceitos de Eletrônica e Arduino</h1>
+    <br><br>
+
+    <h1 class="preto">Entrada digital</h1>
+
+
+<h2 class="sub">O que e a Entrada Digital?</h2>
+<p>Uma entrada digital no Arduino é uma porta que lê informações em um formato  de dois estados: <br> nível lógico alto (5V) ou nível lógico baixo (0V).  Isso permite que o Arduino interaja com o mundo físico lendo <br> sinais de componentes como botões, chaves ou sensores que operam de forma ligada/desligada. </p>
+<br>
+    <p><b class="preto">Binário:</b> Representa apenas dois estados: 0 ou 1.</p>
+
+    <p><b class="preto">Físico:</b> Um botão pressionado ou solto, sensor ligado ou desligado.</p>
+
+    <p><b class="preto">Volts:</b> No Arduino, valores típicos são 0V (LOW) e 5V (HIGH).</p> <br>
+
+    <h2 class="sub">O Conceito Explicado</h2>
+    <p><b class="preto">Binario:</b> A base da eletrônica digital é o sistema binário, que utiliza apenas dois estados <br> lógicos para representar informações: 0 (falso/desligado) ou 1 (verdadeiro/ligado).</p>
+    <br>
+    <p><b class="preto">físico:</b> A entrada digital é a manifestação física desse estado binário. Em termos práticos, é a <br> conexão de um dispositivo (como um botão, sensor de presença ou chave) a um circuito <br> ou controlador (como um microcontrolador ou CLP). Quando o botão é pressionado, o estado <br> físico muda, o que é detectado pelo sistema como uma transição de 0 para 1, ou vice-versa.</p>
+    <br>
+    <p><b class="preto">volts</b> (Tensão): Os níveis binários são implementados fisicamente através de faixas de tensão elétrica. <br> Existe um nível de voltagem específico que o circuito interpreta como <br> "0" e outro nível de voltagem que interpreta como "1".</p>
+    <br><br> <hr>
+
+
+
+    <h1 class="preto">Saída Digital</h1>   
+
+    <h2 class="sub">O que e a Saida Digital?</h2>
+    <p class="letra">Uma saída digital é um pino de um dispositivo eletrônico (como Arduino, ESP32, sensores ou controladores) que pode enviar apenas dois estados elétricos: <br><br>
+    
+        Nível ALTO (HIGH) - normalmente 3,3 V ou 5 V, dependendo do aparelho <br>
+        
+        Nível BAIXO (LOW) - 0 V <br><br>
+        
+        Ela funciona como um interruptor eletrônico, capaz de ligar ou desligar algo, enviar sinais ou controlar outros componentes. <br> Como fornece pouca corrente, costuma ser usada para acionar lógica ou, com ajuda de componentes adicionais (transistor, relé, etc.), controlar cargas maiores.</p>
+    <br>
+    <p><b class="preto">Binário:</b> 0 (LOW) ou 1 (HIGH).</p>
+
+    <p><b class="preto">Físico:</b> Acionar um LED, interruptor, buzzer etc.</p>
+
+    <p><b class="preto">Volts:</b> 0V para LOW e 5V para HIGH.</p>
+    <br><br>
+
+    <h2 class="sub">O Conceito Explicado</h2>
+    <p><b class="preto">Binario:</b> O núcleo da saída digital é o sistema binário, que utiliza apenas dois estados: 0 e 1. <br> Esses estados representam conceitos lógicos como "ligado/desligado", "verdadeiro/falso" ou "ativo/inativo". <br> É a linguagem que os sistemas digitais usam para processar e transmitir informações.</p>
+    <br>
+    <p><b class="preto">Fisico:</b> Refere-se à implementação material e ao efeito prático da saída digital no mundo real. Fisicamente, a saída é um componente eletrônico <br> (como um pino de um microcontrolador, a saída de um Controlador Lógico Programável (CLP), um relé, transistor ou tiristor) <br> que alterna seu estado físico com base no sinal binário/tensão. </p>
+    <br>
+    <p><b class="preto">Volts</b> (Nível de Tensão): É a manifestação elétrica real do sinal binário. Em sistemas digitais, o 0 e o 1 correspondem a faixas específicas de níveis de tensão <br> (volts). Por exemplo, em muitos sistemas, 0V (zero volts) pode representar o estado lógico 0, e +5V (cinco volts) ou +3.3V pode representar o estado lógico 1. <br> Esses níveis são discretos e bem definidos, não havendo valores intermediários (como 2.5V, a menos que esteja em transição).</p>
+    <br><br><br> <hr>
+
+
+
+    <h1 class="preto">Entrada Analógica</h1> 
+        <h2 class="sub">Oque é uma entrada Analogica?</h2>
+<p> Uma entrada analógica é uma porta de um dispositivo, como um CLP, que recebe sinais elétricos contínuos <br> que representam  grandezas  físicas como temperatura, pressão ou vazão. Diferentemente de um sinal digital (que é binário), <br> um sinal analógico pode assumir qualquer valor dentro de uma faixa, como 4-20 mA ou 0-10 V, representando com precisão a <br> variação da grandeza medida. </p></p>
+<br>
+    <p><b class="preto">Binário:</b> Convertida pelo controlador em valores digitais de 0 a 1023.</p>
+
+    <p><b class="preto">Físico:</b> Grandezas variáveis como luz, temperatura, posição.</p>
+
+    <p><b class="preto ">Volts:</b> Entre 0V e 5V no Arduino Uno.</p>
+        <br>
+    <h2 class="sub">O Conceito Explicado</h2>
+
+    <p><b class="preto">Binario:</b>
+        É aqui que a "entrada analógica" se torna um sinal digital para ser processada por um computador. <br> O sistema eletrônico usa um Conversor Analógico-Digital (ADC) para amostrar o nível de tensão <br> (volts) e converter esse valor em um número binário  (uma sequência de zeros e uns). </p>
+<br>
+    <p><b class="preto">Fisico:</b>Uma entrada analógica física refere-se a uma porta ou terminal em um dispositivo eletrônico <br> (como um CLP ou Arduino) capaz de medir um sinal contínuo e variável proveniente de uma grandeza física do mundo real.</p>
+<br>
+     <p><b class="preto">Volts:</b>Para que um sistema eletrônico (como um microcontrolador ou CLP) possa "entender" esse fenômeno físico, <br> ele é convertido em um sinal elétrico, especificamente uma tensão (medida em volts, V) ou, às vezes, corrente (mA). </p>   
+<hr>
+
+    <br>
+    <h1 class="preto">Saída Analógica</h1> 
+    <h2 class="sub">O que é uma Saida Analogica?</h2>
+    <p>Uma saída analógica é um sinal de tensão ou corrente contínuo que pode assumir uma gama infinita de valores dentro de um intervalo específico, <br> diferentemente do sinal digital, que é composto por apenas dois estados (ligado/desligado). Em sistemas de automação, a saída analógica é usada para controlar dispositivos <br> que precisam de níveis variáveis, como a velocidade de um motor ou a posição de uma válvula, enviando comandos proporcionais em vez de simplesmente ligar ou desligar. </p>
+
+    <p><b class="preto">Binário:</b> Valor PWM de 0 a 255.</p>
+
+    <p><b class="preto">Físico:</b> Simulação de tensão variável por modulação PWM.</p>
+
+    <p><b class="preto">Volts:</b> Pulsos entre 0V e 5V que simulam níveis intermediários.</p>
+<br><br>
+
+
+
+       <h1 class="preto">Arduino</h1>
+        <img src="./arduino.png" width="300" height="300" alt="">
+
+       <br>
+       <h2 class="sub">O que é o Arduino?</h2> 
+    <p>O Arduino é uma plataforma de prototipagem eletrônica criada para facilitar o desenvolvimento de projetos interativos. Ele é formado por uma placa física, que contém um microcontrolador, e por um software, chamado Arduino IDE, onde são escritos os programas que controlam a placa.
+
+        Com o Arduino, é possível conectar sensores, como os de temperatura, luz ou movimento, e atuadores, como LEDs, motores e displays, permitindo criar sistemas automatizados de forma simples e acessível. A plataforma se tornou muito popular porque é fácil de aprender, barata e oferece grande flexibilidade para experimentos, sendo usada por estudantes, hobbyistas, professores e até profissionais.
+        
+        Além disso, o Arduino possui uma comunidade mundial ativa, que disponibiliza exemplos, bibliotecas e tutoriais, facilitando ainda mais a criação de projetos. Graças a essa combinação de praticidade e versatilidade, o Arduino é hoje uma das ferramentas mais utilizadas para aprender eletrônica, programação e desenvolver soluções inovadoras.</p>
+
+
+
+    <br>
+    <h2 class="preto">O que é um Microcontrolador</h2> 
+    <img src="./micro controlador.png" width="300" height="300" alt="">
+    <p>Um microcontrolador é um pequeno computador completo em um único chip, projetado para realizar tarefas específicas em sistemas embarcados. Ele integra um processador, memória (RAM e ROM/Flash) e periféricos de entrada/saída (como temporizadores, conversores analógico-digitais e portas de comunicação) em um único circuito integrado. Essa integração torna-o compacto, econômico e eficiente para controlar funções em dispositivos como eletrodomésticos, brinquedos, automóveis e sistemas de automação. .</p>
+
+
+
+    <h2 class="sub">Microcontrolador do Arduino</h2> 
+    <p><b class="preto ">Modelo:</b> ATmega328P</p> <p><b class="preto"></b></p>
+
+    <p><b class="preto">Fabricante:</b> Atmel</p>
+    <br>
+
+
+
+    <h2 class="sub">Linguagem de Programação do Arduino</h2>
+    <p>Linguagem baseada em C/C++, e em alguns casos o  MicroPython também é usado.</p>
+    <br>
+
+
+
+    <h2 class="sub">Onde o Arduino é Programado</h2>
+    <p>O Arduino pode ser programado em um computador utilizando o software Arduino IDE, que pode ser baixado no site oficial do Arduino. <br> Para quem não quer ou não pode instalar o software, também existe a opção do Arduino Web Editor, uma ferramenta online que permite <br> programar o Arduino diretamente no navegador. </p>
+    <br><br>
+
+
+    <h2 class="preto">Valor em Volts da Entrada Analógica e Resolução</h2>
+    <p><b class="preto">Tensão:</b> 0V a 5V.</p>
+
+    <p><b class="preto">Resolução:</b> 10 bits (0 a 1023).</p>
+
+    <br>
+
+    
+    <h2 class="sub">Valor da Entrada Digital em Volts</h2>
+    <p><b class="preto">LOW:</b> 0V a aproximadamente 1,5V. HIGH: acima de ~3V até 5V.</p>
+
+    <br>
+
+
+    <h1 class="sub">Valor da Saída Digital em Volts</h1>
+    <p> <b class="preto">LOW:</b> 0V. HIGH: 5V.</p>
+    
+    <br>
+
+    <h2 class="sub">O Conceito Explicado</h2>
+    <p>O valor da saída digital em um Arduino é de (0V) (nível baixo, ou LOW) ou (5V\) (nível alto, ou HIGH). O pino de saída opera entre esses dois estados para transmitir sinais lógicos. Alguns modelos mais recentes, como o Arduino Nano, funcionam em \(3,3V\), portanto, os níveis lógicos serão de \(0V\) e \(3,3V\). </p>
+    <br><br>
+
+
+    <h1 class="preto">Multímetro</h1><br>
+        <img src="./multimetro.jpg"  width="300" height="" alt="3">
+
+    <h2 class="sub">O que é um Multímetro?</h2>
+    <p>Um multímetro é um instrumento de medição eletrônico que combina várias funções para medir grandezas elétricas básicas, como tensão (em volts), corrente (em amperes) e resistência (em ohms). Ele é usado por eletricistas, técnicos e entusiastas para diagnosticar problemas, realizar testes em circuitos e sistemas de fiação, e garantir o funcionamento correto de equipamentos elétricos. Existem modelos analógicos (com ponteiro) e digitais (com visor de cristal líquido), sendo os digitais os mais comuns hoje em dia. </p>
+    
+    <br>
+    <br>
+
+
+
+    <h1 class="preto">Grandezas Medidas</h1>
+    <ul>
+        <li>Tensão (V)</li>
+        <li>Corrente (A)</li>
+        <li>Resistência (Ω)</li>
+        <li>Continuidade</li>
+
+        <br><br>
+        <h2 class="sub">O Conceito Explicado</h2>
+        <p>O Arduino, por si só, mede fundamentalmente tensão elétrica (analógica e digital) e  sinais digitais (níveis lógicos binários).   As grandezas físicas do mundo real são medidas através  de sensores externos que convertem essas grandezas em sinais elétricos interpretáveis pelo Arduino. </p>
+        <br>
+        <p><b class="preto">Tensão:  </b>O que é?</p>
+        <p>É a diferença de potencial elétrico entre dois pontos. É o que “empurra” os elétrons pelo circuito.</p>
+        <br>
+
+        <br>
+
+        <p><b class="preto">Corrente:</b>O que é?</p>
+        <p>É o fluxo de elétrons que passa pelo circuito.É medida em amperes (A).</p>
+        <br>
+
+        <p><b class="preto">Resistência:</b>O que é?</p>
+        <p>É a oposição à passagem de corrente.Quanto maior a resistência, menor a corrente passa.</p>
+
+
+
+    </ul>
+    
+
+
+    <br><br>
+
+
+    <h1 class="preto">O que é Escala de Medição</h1>
+    <p>A escala de medição do Arduino refere-se à faixa de valores que o Conversor Analógico-Digital (ADC) interno pode ler e converter em números digitais. <br> Para o Arduino Uno e a maioria das placas baseadas em AVR, a escala padrão para entradas analógicas é de 0 a 5 volts (V), mapeada para valores digitais de 0 a 1023. </p>
+
+    <br><br>
+
+
+    <h1 class="preto">Lei Utilizada pelo Multímetro</h1>
+    <p>A principal é a Lei de Ohm </p>
+
+    <br><br>
+
+
+    <h1 class="preto">Teste de Continuidade</h1>
+    <p>O teste de continuidade no Arduino serve para verificar se existe uma conexão elétrica entre dois pontos de um circuito, ou seja, se a corrente consegue passar sem interrupções.
+
+        Embora um multímetro seja a ferramenta tradicional para isso, o Arduino pode ser usado como alternativa quando você não tem um. <br>    
+        Serve também para achar fios rompidos ou trilhas quebradas</p>
+
+
+    <br>
+    <br>
+    <br>    
+    <br>
+
+
+    <h1 class="preto ">Medição de Resistência</h1>
+    <p>O Arduino não mede resistência diretamente, mas é possível determinar o valor de um resistor usando a leitura de tensão nos seus pinos analógicos. Para isso, utiliza-se um método chamado divisor de tensão. <br>
+
+        A ideia é conectar a resistência desconhecida em série com uma resistência conhecida, ligando a combinação entre a alimentação do Arduino e o terra. O ponto de conexão entre os dois resistores é ligado a um pino analógico do Arduino, que mede a tensão nesse ponto. <br>
+         
+        A tensão medida depende das duas resistências e permite calcular o valor da resistência desconhecida a partir da leitura realizada pelo Arduino. O conversor analógico-digital do Arduino transforma a tensão em um valor numérico, que é então interpretado para determinar a resistência. <br>
+        
+        Esse método é muito útil não apenas para medir resistores comuns, mas também para sensores resistivos, como sensores de luz ou de temperatura, permitindo que o Arduino transforme variações de resistência em sinais elétricos que podem ser processados e interpretados.</p> <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <h1 class="preto">Medição de Tensão em Circuito com Resistor e LED</h1>
+    <p>O multímetro deve estar em paralelo com o componente e na escala de tensão contínua (DCV).</p>
+
+    <br><br>
+
+    <h1>Medição de Corrente Elétrica no Circuito</h1>
+    <p>O multímetro deve ser colocado em série no circuito, na escala adequada de corrente.</p>
+
+</body>
+</html>

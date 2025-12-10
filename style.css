@@ -1,5 +1,5 @@
 body{
-    background-color: rgba(133, 90, 11, 0.897);
+    background-color: rgba(60, 201, 90, 0.603) ;
     color:  white;
     text-align: center;
     font-size: 1.2rem;
@@ -29,6 +29,11 @@ a:active{
     border-radius: 4px;
 }
 
+.tamanho img{
+    width: 360px;
+    height: 300px;
+    
+}
 
 .Foto-robo img{
     width: 400px;
@@ -44,4 +49,44 @@ a:active{
 .robo-index{
     width: 300px;
     height: 300px;
+}
+
+.conceito{
+    color: black;
+}
+
+.preto{
+    color: black ;
+}
+
+.titulo{
+    color: rgba(55, 0, 255, 0.863);
+
+}
+
+.sub{
+    color: rgb(103, 100, 100);
+}
+
+.green{
+    color: green;
+
+}
+
+header{
+    background-color: rgba(31, 177, 31, 0.507);
+    width: 100%;
+    padding: 15px 0px;
+    height: 50%;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+hr{
+    border: none ;
+    border-top: 2px solid black;
+
 }
